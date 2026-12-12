@@ -1,11 +1,39 @@
 # Screenshot X
 
-Screenshot X is a screenshot and screen-recording app for macOS, modeled on CleanShot X. It covers area,
-window, fullscreen, scrolling and text (OCR) captures, a Quick Access overlay, an annotation editor, floating
-pins, video and GIF recording, a video editor and a capture history.
+A screenshot and screen-recording app for macOS, modeled on CleanShot X. Capture an area, a window, a scrolling page or the text on screen, annotate it, pin it, or record a video or GIF. Everything stays on your Mac.
 
-It is built with **Rust + Tauri 2** on the native side (ScreenCaptureKit, AVFoundation, Vision) and
-**React + TypeScript + Tailwind** for the interface. Everything runs locally: nothing is uploaded anywhere.
+![The editor: a screenshot on a gradient background, with arrows, a highlight box, counters, text and a blurred id](docs/screenshots/annotate.png)
+
+Built with **Rust + Tauri 2** on the native side (ScreenCaptureKit, AVFoundation, Vision) and **React + TypeScript + Tailwind** for the interface. Nothing is uploaded anywhere.
+
+## What it does
+
+| | |
+| --- | --- |
+| **Capture** | Area, window (with or without shadow), fullscreen, previous area, self-timer. A magnifier and a live size label follow the cursor. The screen freezes while you select, so open menus and hover states stay visible. |
+| **All-In-One** | One editable selection with size fields and presets, then one click for a screenshot, scrolling capture, OCR, video or GIF. |
+| **Scrolling capture** | Scroll and the page is stitched as you go, up to 60 frames per second, with a live preview. Sticky headers and fixed sidebars aren't repeated. |
+| **Capture text** | OCR with a local Ollama model (GLM-OCR) or Apple Vision. Reads QR codes and barcodes too. |
+| **Quick Access** | Each capture lands as a card in a screen corner: copy, save, edit, pin, or drag it into any app. |
+| **Annotate** | Arrows, shapes, text, counters, pen, highlighter, spotlight, pixelate or blur, crop, and backgrounds (gradients, wallpaper, padding, shadow, corner radius) with presets. One-letter shortcut per tool. |
+| **Pins** | Always-on-top screenshots you can resize, fade, or lock as click-through. |
+| **Recording** | Video (H.264 or HEVC) or GIF of an area, a window or the full screen. Microphone and computer audio, a camera bubble, click highlights and keystrokes. |
+| **Video Editor** | Trim on a filmstrip, pick quality and resolution, export as video or GIF with a size estimate. |
+| **History** | Recent captures, filterable and searchable, until they expire. |
+| **Automation** | A `screenshotx://` URL scheme for every action. |
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/overlay-allInOne.png" alt="All-In-One selection with its toolbar" /></td>
+    <td><img src="docs/screenshots/overlay-area.png" alt="Capture Area with magnifier and size label" /></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/prefs-general.png" alt="General settings" /></td>
+    <td><img src="docs/screenshots/prefs-recording.png" alt="Recording settings" /></td>
+  </tr>
+</table>
+
+Every feature and shortcut is listed in [docs/features.md](docs/features.md).
 
 ## Requirements
 
@@ -99,3 +127,7 @@ See [docs/storage.md](docs/storage.md) for the details.
 - [Storage and retention](docs/storage.md): where captures live, when they're deleted, and moving the data
   folder.
 - [Development](docs/development.md): architecture, debugging, the browser preview and known pitfalls.
+
+## Screenshots
+
+The images above are the app's own interface, run in a browser with the dev preview (`pnpm dev`), where native commands are mocked. The captured image is a screenshot of another of my projects.
