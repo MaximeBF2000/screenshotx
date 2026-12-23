@@ -1,8 +1,8 @@
 # Screenshot X
 
-[![Screenshot X launch video (click to watch with sound)](marketing/product-video/screenshotx-preview.webp)](marketing/product-video/screenshotx-launch.mp4)
+[![Screenshot X launch video (click to watch with sound)](marketing/product-video/screenshotx-preview.webp)](marketing/product-video/screenshotx-web.mp4)
 
-<p align="center"><a href="marketing/product-video/screenshotx-launch.mp4">▶ Watch the full video with sound</a></p>
+<p align="center"><a href="marketing/product-video/screenshotx-web.mp4">▶ Watch the full video with sound</a></p>
 
 A screenshot and screen-recording app for macOS, modeled on CleanShot X. Capture an area, a window, a scrolling page or the text on screen, annotate it, pin it, or record a video or GIF. Everything stays on your Mac.
 
